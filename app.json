@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "Blog Educacional",
+    "slug": "blog-educacional",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.blogeducacional.app",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["http", "https"],
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        },
+        "NSCameraUsageDescription": "Este aplicativo precisa acessar a câmera para tirar fotos das posts do blog.",
+        "NSPhotoLibraryUsageDescription": "Este aplicativo precisa acessar a galeria de fotos para selecionar imagens das posts do blog.",
+        "NSPhotoLibraryAddUsageDescription": "Este aplicativo precisa salvar fotos na galeria.",
+        "NSUserNotificationsUsageDescription": "Este aplicativo precisa enviar notificações para alertá-lo sobre prazos de posts do blog."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "usesCleartextTraffic": true,
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.blogeducacional.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-localization",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#1DD1B0",
+          "sounds": []
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Este aplicativo precisa acessar a galeria de fotos para selecionar imagens das posts do blog.",
+          "cameraPermission": "Este aplicativo precisa acessar a câmera para tirar fotos das posts do blog."
+        }
+      ]
+    ]
+  }
+}
